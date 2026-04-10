@@ -1,0 +1,6 @@
+.env
+.venv
+.vscode
+dataset/
+azure/
+annandowndown_accessKeys.csv

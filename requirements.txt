@@ -1,0 +1,6 @@
+opencv-python
+boto3
+msrest
+requests
+numpy
+dotenv
