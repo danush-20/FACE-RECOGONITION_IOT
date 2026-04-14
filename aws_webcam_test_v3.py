@@ -131,7 +131,7 @@ def draw_overlay(frame, name: str, confidence: float, busy: bool):
     overlay = frame.copy()
     cv2.rectangle(overlay, (0, 0), (W, 46), (10, 10, 10), -1)
     cv2.addWeighted(overlay, 0.7, frame, 0.3, 0, frame)
-    cv2.putText(frame, "AWS Rekognition — Face Recognition",
+    cv2.putText(frame, "Face Recognition",
                 (10, 17), cv2.FONT_HERSHEY_DUPLEX, 0.55, (0, 255, 136), 1)
     cv2.putText(frame, "Q = quit",
                 (10, 38), cv2.FONT_HERSHEY_DUPLEX, 0.4, (80, 80, 80), 1)
